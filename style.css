@@ -1,0 +1,103 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.wrapper
+{
+  height: 100vh;
+  width: 100vw;
+background: linear-gradient(90deg,rgba(15, 72, 110, 1) 100%, rgba(30, 85, 133, 1) 26%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  
+
+ }
+
+.gameInfo{
+    
+  font-size: 20px;
+   padding: 0.3em 0.5em;
+   border-radius: 0.3em ;
+   border: none;
+   cursor: pointer;
+  background-image: linear-gradient(90deg, #1CB5E0 0%, #000851 100%);
+  color: white;
+ box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+ 
+
+}
+
+.tikTakTO{
+    max-width: 20rem;
+    width: 90% ;
+    background: linear-gradient(90deg,rgba(151, 169, 209, 0.75) 100%, rgba(30, 85, 133, 1) 26%);
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 2rem;
+    display: grid;
+    border-radius: 0.3em;
+    grid-template-columns: repeat(3,1fr);
+    aspect-ratio: 1/1;
+    
+}
+
+
+.box{
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1/1;
+    font-size: 3rem;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.box1,.box2,.box4,.box5{
+    border-right: 2px solid white;
+    border-bottom: 2px solid white;
+}
+
+.box3,.box6{
+    border-bottom:2px solid white;
+}
+.box7,.box8{
+    border-right: 2px solid white;
+}
+
+.win{
+   background:rgb(10, 214, 10);
+   
+   
+   
+}
+
+
+.btn{
+   
+   font-size: 20px;
+   padding: 0.3em 0.5em;
+   border-radius: 0.3em ;
+   border: none;
+   cursor: pointer;
+  background-image: linear-gradient(90deg, #1CB5E0 0%, #000851 100%);
+  color: white;
+ box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+ display: none;
+
+
+    
+}
+.active{
+    display: flex;
+}
+
+.btn:active{
+    box-shadow: none;
+    font-size: 18px;
+}
